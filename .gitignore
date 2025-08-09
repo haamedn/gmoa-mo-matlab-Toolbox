@@ -1,0 +1,7 @@
+# MATLAB temp files
+*.asv
+*.m~*
+*.mex*
+*.autosave
+.DS_Store
+Thumbs.db
